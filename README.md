@@ -3,3 +3,4 @@ Automated **Synthetic Endpoint Health, SSL/TLS Expiry & JSON Contract Auditor** 
 
 ## Terminal Preview
 ![APISentinel Demo](assets/demo.png)
+
