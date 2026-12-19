@@ -1,0 +1,20 @@
+﻿{
+  "timeout_sec": 10,
+  "ssl_min_days_valid": 14,
+  "endpoints": [
+    {
+      "name": "BMKG-Gempa-Terkini",
+      "url": "https://data.bmkg.go.id/DataMKG/TEWS/gempaterkini.json",
+      "expected_status": 200,
+      "max_latency_ms": 3000,
+      "contract_type": "bmkg_quake_feed"
+    },
+    {
+      "name": "WaterWatch-Web-Platform",
+      "url": "https://waterwatch-sandy.vercel.app",
+      "expected_status": 200,
+      "max_latency_ms": 3000,
+      "contract_type": "html_page"
+    }
+  ]
+}
