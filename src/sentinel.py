@@ -107,7 +107,7 @@ def probe_endpoint(ep: EndpointConfig, timeout_sec: int, ssl_min_days: int) -> P
 
 
 def run_audit(config_path: str, json_output: bool = False) -> int:
-    raw = json.loads(Path(config_path).read_text(encoding="utf-8"))
+    raw = json.loads(Path(config_path).read_text(encoding="utf-8-sig"))
     manifest = SentinelManifest.model_validate(raw)
     results = [probe_endpoint(ep, manifest.timeout_sec, manifest.ssl_min_days_valid) for ep in manifest.endpoints]
     if json_output:
@@ -129,3 +129,4 @@ def run_audit(config_path: str, json_output: bool = False) -> int:
 if __name__ == "__main__":
     cfg = sys.argv[1] if len(sys.argv) > 1 else "configs/endpoints.json"
     sys.exit(run_audit(cfg, json_output=("--json" in sys.argv)))
+
