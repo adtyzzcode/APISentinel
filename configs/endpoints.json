@@ -10,11 +10,11 @@
       "contract_type": "bmkg_quake_feed"
     },
     {
-      "name": "WaterWatch-Web-Platform",
-      "url": "https://waterwatch-sandy.vercel.app",
+      "name": "GitHub-REST-API",
+      "url": "https://api.github.com",
       "expected_status": 200,
       "max_latency_ms": 3000,
-      "contract_type": "html_page"
+      "contract_type": "json_object"
     }
   ]
 }
